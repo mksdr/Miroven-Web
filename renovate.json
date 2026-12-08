@@ -2,5 +2,70 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "timezone": "Asia/Seoul",
+  "schedule": [
+    "* * * * 1"
+  ],
+  "prConcurrentLimit": 3,
+  "automerge": false,
+  "vulnerabilityAlerts": {
+    "schedule": [
+      "at any time"
+    ],
+    "groupName": null,
+    "automerge": false
+  },
+  "packageRules": [
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "astro",
+        "@astrojs/check",
+        "typescript"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "Astro toolchain"
+    },
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "astro",
+        "@astrojs/check",
+        "typescript"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "groupName": null
+    },
+    {
+      "matchManagers": [
+        "nodenv",
+        "npm"
+      ],
+      "matchDepNames": [
+        "node"
+      ],
+      "groupName": "Node.js runtime",
+      "rangeStrategy": "bump"
+    },
+    {
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "GitHub Actions"
+    }
   ]
 }

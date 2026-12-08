@@ -17,7 +17,7 @@ Astro로 만든 Miroven 공식 홈페이지입니다. 제품 소개, 한국어·
 
 ## 로컬 개발
 
-Node.js **26.13.1 LTS**와 함께 제공되는 npm을 사용합니다. GitHub Actions와 Cloudflare Pages는 `.node-version`에서 버전을 읽습니다. fnm을 사용한다면 저장소 루트에서 `fnm install`과 `fnm use`를 실행한 뒤 아래 npm 명령을 실행하세요.
+`.node-version`에 지정된 Node.js 버전과 함께 제공되는 npm을 사용합니다. GitHub Actions와 Cloudflare Pages는 `.node-version`에서 버전을 읽습니다. fnm을 사용한다면 저장소 루트에서 `fnm install`과 `fnm use`를 실행한 뒤 아래 npm 명령을 실행하세요.
 
 ```sh
 npm ci

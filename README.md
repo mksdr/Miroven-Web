@@ -17,7 +17,7 @@ This repository builds a static website. Journal editing, authentication, vault 
 
 ## Local development
 
-Use Node.js **26.13.1 LTS** and its bundled npm. GitHub Actions and Cloudflare Pages read the version from `.node-version`. If you use fnm, run `fnm install` and `fnm use` from the repository root before running the npm commands below.
+Use the Node.js version specified in `.node-version` and its bundled npm. GitHub Actions and Cloudflare Pages read the version from `.node-version`. If you use fnm, run `fnm install` and `fnm use` from the repository root before running the npm commands below.
 
 ```sh
 npm ci
